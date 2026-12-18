@@ -4,7 +4,7 @@
 ### Digital Marketer | IT Operations & Tech Support | Graphic & Video Designer @ **MK Supplies Egypt**
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201039725924)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Mhsn_mk2027)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhsn-mk2027)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Mhsn_mk2027)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mhsn.mk2027)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/mhsn.mk2027)
@@ -18,7 +18,7 @@ Multi-disciplinary **Hybrid Professional** bridging **IT Infrastructure & Operat
 
 - 💼 **Current Role:** Digital Marketer, IT Specialist, Graphic & Video Designer @ **MK Supplies Egypt**
 - ⚙️ **Focus:** Streamlining workflows, managing tech infrastructure, executing high-impact marketing campaigns, and crafting visual content.
-- 📂 **Portfolio:** [View My Work Samples](https://bit.ly/Samples_Eng-Mohamed)
+- 📂 **Portfolio:** [View My Work Samples (Google Drive)](https://drive.google.com/drive/u/0/mobile/folders/1FwEk7rnPNwHHxg6zbzxeTpjdmU_ApBK_?usp=sharing&pli=1)
 
 ---
 
@@ -67,7 +67,8 @@ Multi-disciplinary **Hybrid Professional** bridging **IT Infrastructure & Operat
 - 🎨 **التصميم الجرافيكي والمونتاج:** تصميم الهويات البصرية والمطبوعات (وفق معايير الطباعة الدقيقة)، المونتاج، الريلز الترويجية، والموشن جرافيك.
 
 #### 📂 روابط سريعة:
-- **معرض الأعمال:** [تصفح نماذج أعمالي](https://bit.ly/Samples_Eng-Mohamed)
+- **معرض الأعمال:** [تصفح نماذج أعمالي على Google Drive](https://drive.google.com/drive/u/0/mobile/folders/1FwEk7rnPNwHHxg6zbzxeTpjdmU_ApBK_?usp=sharing&pli=1)
+- **لينكد إن:** [LinkedIn Profile](https://www.linkedin.com/in/mhsn-mk2027)
 - **واتساب / هاتف:** [`+20 103 972 5924`](https://wa.me/201039725924)
 
 </div>
@@ -78,8 +79,9 @@ Multi-disciplinary **Hybrid Professional** bridging **IT Infrastructure & Operat
 
 - 📱 **Phone / WhatsApp:** [`+20 103 972 5924`](https://wa.me/201039725924)
 - 📧 **Email:** [mhsn.mail24@gmail.com](mailto:mhsn.mail24@gmail.com)
+- 🔗 **LinkedIn:** [linkedin.com/in/mhsn-mk2027](https://www.linkedin.com/in/mhsn-mk2027)
 - 🌐 **Facebook / Instagram / WhatsApp:** `@mhsn.mk2027`
-- 🔗 **LinkedIn / X:** `@Mhsn_mk2027`
+- 𝕏 **X:** `@Mhsn_mk2027`
 - 📍 **Location:** October Gardens, Giza, Egypt
 
 <div align="center">
